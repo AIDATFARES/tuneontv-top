@@ -1,0 +1,61 @@
+/* TuneOnTV design tokens: warm cream canvas, cherry-red primary, charcoal accent, 8-10px corners, no gradients or glows */
+:root {
+  --bg: #faf5ec;
+  --bg-2: #f1e9da;
+  --bg-3: #e6dcc9;
+  --panel: #ffffff;
+  --panel-2: #fffdf8;
+  --field: #fffdf8;
+  --surface: #fffdf8;
+  --surface-2: #efe6d6;
+  --border: #e2d8c6;
+  --border-strong: #c9bca5;
+
+  --text: #25262b;
+  --text-2: #3d3e44;
+  --muted: #5c5a57;
+  --link: #b3203b;
+
+  --c1: #b3203b;
+  --c1-deep: #8f1a30;
+  --c2: #2b2c31;
+  --c2-ink: #2b2c31;
+  --c3: #b3203b;
+  --c3-soft: #f6e1e4;
+  --ink: #25262b;
+  --night: #25262b;
+  --wa: #25d366;
+  --wa-hover: #3ee07c;
+  --wa-ink: #0b6b3a;
+  --danger: #b3261e;
+  --warn: #9a6400;
+
+  --grad: #b3203b;
+  --grad-warm: #2b2c31;
+  --grad-text: #b3203b;
+  --grad-aurora: #f1e9da;
+  --shadow: 0 1px 2px rgba(15, 23, 42, 0.06);
+  --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05);
+  --glow: none;
+  --lift: 0 2px 6px rgba(15, 23, 42, 0.08);
+
+  --font-body: var(--font-body-face), system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-display: var(--font-head), var(--font-body);
+
+  --r-xs: 3px;
+  --r-sm: 4px;
+  --r: 6px;
+  --r-lg: 8px;
+  --r-pill: 999px;
+
+  --container: 1180px;
+  --gutter: 20px;
+  --header-h: 72px;
+
+  --ease: ease;
+  --ease-out: ease;
+  --dur: 0.3s;
+  --dur-fast: 0.15s;
+
+  color-scheme: light;
+}
